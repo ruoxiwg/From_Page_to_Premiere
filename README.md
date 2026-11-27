@@ -1,6 +1,7 @@
 # 📚🎬 From Page to Premiere — Finding the Next Book-to-Film Masterpiece
 
 > **Le Wagon Data Analytics — Final Project** · Batch #2196 · Paris · March 2026
+
 > A multi-criteria scoring model that helps film producers identify the books with the highest cinematic potential — and recommends a budget range and a director to adapt them.
 
 ![Banner](images/banner.png)
@@ -211,7 +212,7 @@ After the demo day, every KPI was re-audited against the underlying tables. Deta
 
 | Name | Links |
 |---|---|
-| **Ruoxi Wang** | [LinkedIn](https://www.linkedin.com/in/ruoxi-wang-157840175/) · [GitHub](https://github.com/ruoxiwg) |
+| **Ruoxi Wang** | [LinkedIn](https://www.linkedin.com/in/ruoxi-wang-157840175/) |
 | **Benja Razafimandimby** | [LinkedIn](https://www.linkedin.com/in/benja-razafimandimby/) |
 | **Lucie Paradis** | [LinkedIn](https://www.linkedin.com/in/lucie-paradis-569ab714b/) |
 | **Zoé Le Bras** | [LinkedIn](https://www.linkedin.com/in/zoelebras/) |
