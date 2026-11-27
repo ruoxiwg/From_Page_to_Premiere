@@ -1,0 +1,201 @@
+genres,directors,nb_films,popularity_score,prestige_score,financial_score
+Fantasy / Fantastique,David Fincher,1,10.0,9.0,10.0
+Thriller / Mystery,M.J. Bassett,1,5.0,2.0,7.7
+Drama,Erik Van Looy,1,6.3,1.0,5.7
+Adventure,Walt Becker,1,4.3,3.3,9.0
+Music,Ryan Murphy,1,7.0,6.3,8.3
+Comedy,Chris Rock,1,4.0,3.7,6.3
+Comedy,Adam Brooks,1,1.0,1.0,1.0
+Comedy,Adam Gierasch,1,3.0,2.0,4.3
+Adventure,Alan Taylor,1,8.0,6.7,10.0
+Thriller / Mystery,David Lowery,1,8.3,8.3,8.0
+Biography,Adam McKay,1,9.3,8.3,8.3
+Drama,Robert Schwentke,1,8.3,5.3,8.7
+Thriller / Mystery,Conrad Janis,1,1.3,1.0,3.7
+Action,Lee Tamahori,2,8.0,6.0,10.0
+Music,Giasuddin Selim,1,2.3,1.0,4.0
+Thriller / Mystery,Joe Wright,2,8.7,8.3,8.3
+Romance,Michael Showalter,2,7.3,7.7,3.0
+Action,Bong Joon Ho,1,8.7,8.7,9.0
+Comedy,Robert Pulcini,2,7.7,8.3,7.3
+Drama,Atom Egoyan,1,7.0,6.3,6.0
+Family,Rob Zombie,1,6.3,7.7,6.0
+Animation,Dave Willis,1,5.7,4.0,5.3
+Comedy,Terry Zwigoff,1,8.7,9.3,5.7
+Drama,Simon Brand,1,5.7,4.0,5.0
+Drama,Andrea Di Stefano,1,6.7,3.0,5.7
+Thriller / Mystery,Kae-Byeok Lee,1,4.0,5.7,3.3
+Drama,Masashi Andô,1,2.3,3.7,3.0
+Thriller / Mystery,Lee Hae-young,1,4.0,7.3,3.0
+Drama,Roger Michell,2,6.0,7.0,3.7
+Sport,Andrew Haigh,1,7.7,8.3,3.7
+Drama,Catherine Corsini,1,4.3,7.0,5.0
+Romance,Akiva Goldsman,1,6.0,3.0,7.0
+Romance,Pat OConnor,1,7.7,3.0,8.0
+Science Fiction,Chris Wedge,1,7.3,7.0,9.7
+Romance,Rainer Sarnet,1,4.7,9.3,4.0
+Thriller / Mystery,Miguel Ángel Vivas,1,4.3,5.3,3.0
+Thriller / Mystery,Jim Sonzero,1,4.3,3.0,7.0
+Horror,Gil Kenan,1,5.0,5.0,8.7
+Music,Malcolm Washington,1,3.3,7.3,1.0
+Adventure,Andrew Stanton,1,7.0,5.7,9.3
+Thriller / Mystery,Vitor Cardoso,1,1.0,1.0,1.0
+Comedy,Shari Springer Berman,2,7.7,8.3,7.3
+Science Fiction,George Clooney,1,8.0,7.3,7.7
+Comedy,Luc Besson,2,6.7,6.7,7.7
+Thriller / Mystery,Harry Bradbeer,1,7.3,7.3,4.0
+Comedy,Jon M. Chu,1,7.3,7.7,9.7
+Drama,Stuart Beattie,1,5.3,7.3,6.3
+Fantasy / Fantastique,Julie Taymor,1,7.3,7.0,7.0
+Drama,Eli Roth,1,6.7,6.0,8.0
+Science Fiction,Iain Softley,1,8.3,5.3,7.7
+Thriller / Mystery,Carlota Pereda,1,4.3,8.0,3.0
+Drama,Harsha,1,3.3,1.0,1.0
+Thriller / Mystery,Baltasar Kormákur,3,8.7,8.0,9.0
+Thriller / Mystery,Troy Nixey,1,5.3,5.7,7.0
+Comedy,Jonathan Parker,1,3.0,3.7,2.0
+Drama,Swinton O. Scott III,1,2.7,3.7,1.0
+Romance,Cary Joji Fukunaga,1,9.7,9.3,10.0
+Thriller / Mystery,J Blakeson,1,6.3,3.0,8.7
+Drama,Sergio Castellitto,1,5.3,7.7,4.0
+Sport,Charles Kinnane,1,4.7,2.0,1.0
+Drama,Charles Sturridge,1,4.3,8.0,3.7
+Thriller / Mystery,Paul Haggis,1,8.0,3.7,8.0
+Action,Sofia Coppola,1,8.0,8.7,7.3
+Thriller / Mystery,Neil Jordan,3,6.7,7.7,5.7
+Family,Peter Ramsey,1,8.0,7.7,10.0
+Animation,Gary Winick,1,6.3,8.3,9.3
+Family,Jonathan Entwistle,1,1.0,1.0,1.0
+Science Fiction,James McTeigue,1,7.3,7.0,9.0
+Adventure,Hugh Hudson,1,3.0,3.0,6.7
+Drama,Clint Bentley,1,4.0,4.0,1.0
+Adventure,Angel Manuel Soto,1,6.7,6.7,9.0
+Biography,Joel Edgerton,1,7.3,7.3,6.3
+Horror,Rob Zombie,3,6.3,7.7,6.0
+Drama,Nicolai Fuglsig,1,7.3,4.0,8.0
+Thriller / Mystery,Douglas Aarniokoski,1,3.3,4.0,2.0
+Fantasy / Fantastique,Don Coscarelli,1,5.7,6.0,2.0
+Adventure,Peter Jackson,4,10.0,10.0,10.0
+Comedy,Jiang Liu,1,1.7,1.0,3.0
+Thriller / Mystery,Timur Bekmambetov,2,7.0,7.3,8.3
+Drama,Jon M. Chu,3,7.3,7.7,9.7
+Romance,Paul Thomas Anderson,1,9.7,9.0,7.0
+Thriller / Mystery,Michael Cuesta,1,6.7,4.0,8.0
+Thriller / Mystery,Vadim Perelman,1,8.7,7.7,6.7
+Romance,Garry Marshall,2,7.3,5.3,8.3
+Romance,David Leland,1,3.0,2.0,6.0
+Romance,Juan José Campanella,1,8.7,10.0,6.3
+Romance,Yimou Zhang,2,8.3,8.3,7.0
+Biography,Marielle Heller,1,7.7,9.3,5.7
+Horror,M.J. Bassett,1,5.0,2.0,7.7
+Fantasy / Fantastique,Brett Ratner,1,8.7,6.7,10.0
+Drama,Cord Jefferson,1,8.7,9.0,3.3
+Thriller / Mystery,Hur Jin-ho,1,5.7,7.7,5.7
+Science Fiction,J.J. Perry,1,1.0,1.0,4.7
+Thriller / Mystery,Nia DaCosta,1,6.3,8.3,8.0
+Comedy,Francis Veber,1,4.7,7.3,7.0
+Romance,Hark Tsui,1,6.3,8.0,6.3
+Thriller / Mystery,Janus Metz,1,5.3,3.0,1.0
+Thriller / Mystery,David Bruckner,1,5.7,5.7,1.0
+Drama,Tetsuya Nakashima,2,7.3,7.7,3.7
+Action,Aaron Schneider,1,8.3,6.7,4.7
+Action,Bill Corcoran,1,2.3,2.0,3.3
+Adventure,Gregor Jordan,1,7.0,6.7,5.3
+Romance,Brian Duffield,1,5.3,7.7,1.0
+Music,Sebastián Lelio,1,7.3,7.3,5.7
+Thriller / Mystery,Jonathan Demme,2,7.3,6.7,7.7
+Music,David P. Smith,1,5.3,6.3,7.3
+Drama,Bruno Dumont,1,3.0,3.3,4.7
+Thriller / Mystery,Sean Penn,1,9.7,8.0,7.3
+Documentary,Mike Brett,1,4.7,7.7,2.0
+Drama,Gregor Jordan,2,7.0,6.7,5.3
+Romance,Hugh Hudson,1,3.0,3.0,6.7
+Family,Denise Filiatrault,1,1.3,1.0,4.0
+Comedy,Emma Seligman,1,6.7,8.3,2.0
+Thriller / Mystery,Éric Lartigau,1,4.0,5.0,3.7
+Adventure,Jim Capobianco,1,1.7,6.3,5.0
+Action,Macon Blair,1,2.0,3.3,1.0
+Music,Craig Brewer,1,5.7,3.7,7.7
+Thriller / Mystery,Antonio Manetti,1,3.0,4.7,5.3
+Horror,André Øvredal,2,7.0,7.0,8.0
+Thriller / Mystery,Stephen Daldry,1,9.3,8.3,8.7
+Biography,Michael Grandage,1,6.7,5.3,3.7
+Adventure,Samuel Tourneux,1,1.0,1.0,5.7
+Biography,Peter Berg,1,9.0,7.3,9.3
+Horror,Neil LaBute,1,6.0,5.3,6.3
+Family,Jie Han,1,1.3,5.0,3.7
+Romance,Bobby Farrelly,2,7.3,6.7,8.3
+Drama,Jonathan Demme,2,7.3,6.7,7.7
+Biography,Ron Howard,4,9.3,7.7,9.7
+Thriller / Mystery,John Patrick Shanley,1,8.0,7.0,7.3
+Thriller / Mystery,Rowan Joffe,2,6.7,5.0,6.3
+Drama,Peter Segal,1,6.7,6.0,10.0
+Adventure,John Curran,1,8.3,8.3,6.7
+Action,Paula Ortiz,1,3.0,3.3,2.0
+Action,Roger Donaldson,1,7.7,6.7,8.0
+Action,Dan Bradley,1,6.0,4.3,7.3
+Adventure,Luc Besson,3,6.7,6.7,7.7
+Adventure,Kinji Fukasaku,1,8.3,9.0,4.7
+Drama,Joshua Leonard,1,1.3,7.0,1.0
+Drama,Desiree Akhavan,1,6.0,6.7,4.0
+Drama,Benny Safdie,1,4.0,7.3,2.0
+Science Fiction,Alex Proyas,1,7.3,6.3,10.0
+Sport,Angelina Jolie,1,8.0,7.7,9.0
+Action,Jericca Cleland,1,3.3,5.0,6.0
+Comedy,Lino DiSalvo,1,2.3,2.0,6.3
+Thriller / Mystery,Adam Gierasch,1,3.0,2.0,4.3
+Comedy,Anthony Fabian,1,7.0,7.3,7.0
+Comedy,Christopher Ashley,1,5.3,4.0,1.0
+Romance,Clint Eastwood,1,9.0,8.3,9.0
+Drama,Éric Lartigau,1,4.0,5.0,3.7
+Horror,Miguel Ángel Vivas,1,4.3,5.3,3.0
+Thriller / Mystery,Bruno Forzani,1,2.7,6.3,2.0
+Drama,Sharon Maymon,1,1.3,1.0,4.0
+Romance,Aku Louhimies,2,4.0,5.0,1.0
+Drama,Paul Weitz,3,7.3,6.7,8.0
+Thriller / Mystery,Dmitriy Suvorov,1,1.7,1.0,6.3
+Drama,Tom Donahue,1,3.0,1.0,2.0
+Family,Christophe Barratier,1,7.3,6.3,7.0
+Animation,Thurop Van Orman,1,5.7,6.3,9.0
+Thriller / Mystery,John Harrison,1,3.3,2.0,4.7
+Action,Óskar Thór Axelsson,1,2.7,5.3,3.0
+Horror,David Bruckner,1,5.7,5.7,1.0
+Biography,Glenn Ficarra,1,6.7,3.3,6.7
+Thriller / Mystery,Stuart Gordon,1,4.7,1.0,4.3
+Horror,Don Coscarelli,1,5.7,6.0,2.0
+Biography,Allison Berg,1,3.0,6.7,2.0
+Horror,Jan Svankmajer,1,4.7,8.3,2.0
+Action,Stephen Kay,1,4.7,2.0,6.3
+Music,Thomas Kail,1,9.0,8.7,1.0
+Action,Pete Travis,1,7.3,6.3,7.0
+Action,Cary Joji Fukunaga,2,9.7,9.3,10.0
+Drama,Zoe Lister-Jones,1,3.7,6.3,4.0
+Action,Katsushi Sakurabi,1,3.7,2.0,2.0
+Adventure,Jared Hess,1,9.0,7.7,9.0
+Romance,David O. Russell,1,7.7,9.3,9.0
+Drama,Fenton Bailey,1,4.7,3.0,4.7
+Action,Scott Frank,1,7.3,3.3,7.7
+Adventure,David Bowers,1,5.3,5.0,7.7
+Drama,Baltasar Kormákur,3,8.7,8.0,9.0
+Thriller / Mystery,Walter Hill,1,5.7,3.7,6.7
+Romance,Stephen Chow,1,5.0,6.7,4.0
+Romance,Angel Gracia,1,4.0,5.3,4.0
+Drama,Abdellatif Kechiche,1,8.7,9.7,6.3
+Drama,Yorgos Lanthimos,1,9.7,8.7,8.7
+Romance,Fatih Akin,1,8.0,8.0,4.0
+Fantasy / Fantastique,Mark Waters,3,7.0,7.0,8.7
+Comedy,Petter Næss,1,6.7,8.3,5.0
+Adventure,Stephen Gaghan,2,7.3,6.7,9.7
+Thriller / Mystery,Craig Gillespie,2,8.3,7.3,6.7
+Family,David Bowers,2,5.3,5.0,7.7
+Drama,David F. Sandberg,1,1.0,1.0,1.0
+Romance,Thor Freudenthal,1,6.0,6.3,8.3
+Music,Mike Nawrocki,1,4.0,3.7,6.7
+Drama,Peter Kosminsky,1,6.7,6.3,6.3
+Adventure,Rob Letterman,1,5.7,3.0,10.0
+Thriller / Mystery,Mike Clattenburg,1,5.3,3.0,5.3
+Adventure,Dave Willis,1,5.7,4.0,5.3
+Adventure,D.J. Caruso,1,7.7,5.0,8.0
+Adventure,Jeff Fowler,1,7.0,6.3,10.0
+Drama,Jonathan Glazer,2,8.3,8.7,6.7
+Comedy,Spike Jonze,1,9.0,9.3,8.0
